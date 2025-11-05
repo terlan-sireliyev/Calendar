@@ -1,0 +1,119 @@
+:root {
+  --accent: #1f7adb;
+  --bg: #f6faff;
+  --text-dark: #222;
+  --text-light: #777;
+  --card: #ffffff;
+  --shadow: rgba(0, 0, 0, 0.1);
+  --hover: #e9f1ff;
+}
+
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--bg);
+  height: 100vh;
+  font-family: "Poppins", sans-serif;
+}
+
+.calendar {
+  width: 340px;
+  background: var(--card);
+  border-radius: 20px;
+  box-shadow: 0 10px 25px var(--shadow);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+/* === HEADER === */
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, var(--accent), #4c9eff);
+  color: white;
+  padding: 15px 20px;
+  border-radius: 20px 20px 0 0;
+}
+
+.calendar-header h2 {
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.nav-btn {
+  background: white;
+  color: var(--accent);
+  border: none;
+  padding: 4px 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+/* === WEEK DAYS === */
+.week-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  background: #f0f6ff;
+  font-weight: 600;
+  color: var(--accent);
+  padding: 8px 0;
+}
+
+/* === DAYS GRID === */
+#days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 5px;
+  padding: 10px;
+}
+
+
+#days div {
+  padding: 10px 0;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  color: var(--text-dark);
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  justify-content: center;
+}
+
+/* === STATES === */
+#days div.today,
+#days div.selected {
+ background: var(--accent);
+  color: white;
+  font-weight: bold;
+  box-shadow: 0 0 8px var(--shadow);
+  display: flex;
+  justify-content: center;
+}
+
+#days div.empty {
+  cursor: default;
+  background: transparent;
+}
+.daysAll {
+  padding: 10px;
+  text-align: center;
+  border-radius: 6px;
+  background: #f0f0f0;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.daysAll:hover {
+  background: #dcdcdc;
+}
+.selected {
+  background: #007bff;
+  color: white;
+}
