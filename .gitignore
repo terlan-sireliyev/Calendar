@@ -1,0 +1,10 @@
+# Node.js modul qovluqları (əgər sonradan npm istifadə etsən)
+node_modules/
+
+# IDE və editor faylları
+.vscode/
+*.log
+
+# Sistem faylları (Windows/Mac)
+.DS_Store
+Thumbs.db
